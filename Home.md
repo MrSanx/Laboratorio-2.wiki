@@ -31,4 +31,4 @@
 | 1 | Multisim Lite Software |
 
 ## Rúbrica de evaluación:
-![image](https://user-images.githubusercontent.com/66882366/228723522-4c82506f-f3ed-427d-b01d-f11f5dedb852.png)
+![image](https://user-images.githubusercontent.com/66882366/228723664-2ff4edd6-24f2-47b8-b9fa-c0250ecab7d6.png)
